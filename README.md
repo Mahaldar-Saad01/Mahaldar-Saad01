@@ -25,23 +25,23 @@ Computer Science undergraduate specializing in Artificial Intelligence. Interest
 
 **Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,c,js,java](https://skillicons.dev/icons?i=python,c,js,java)" /> \</p>
+<p>   \<img src="https://skillicons.dev/icons?i=python,c,js,java" /> </p>
 
 **AI / ML & Data Science**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch](https://skillicons.dev/icons?i=tensorflow,pytorch)" /> \</p>
+<p>   \<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" /> </p>
 
 `Scikit-learn` · `NumPy` · `Pandas` · `Matplotlib` · `Model Evaluation` · `Data Preprocessing`
 
 **Backend & Frontend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,fastapi,react,html,css,tailwind,bootstrap](https://skillicons.dev/icons?i=django,fastapi,react,html,css,tailwind,bootstrap)" />
-\</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=django,fastapi,react,html,css,tailwind,bootstrap" />
+</p>
 
 **Databases & Development Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,postman,linux](https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,postman,linux)" /> \</p>
+<p>   <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,postman,linux" /> </p>
 
 ---
 
@@ -56,25 +56,25 @@ Computer Science undergraduate specializing in Artificial Intelligence. Interest
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=Mahaldar-Saad01&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Mahaldar-Saad01\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img height="160" src="[https://streak-stats.demolab.com?user=Mahaldar-Saad01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Mahaldar-Saad01\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+<p align="center">   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mahaldar-Saad01&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />   <img height="160" src="https://streak-stats.demolab.com?user=Mahaldar-Saad01&theme=tokyonight&hide_border=true" /> </p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaldar-Saad01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaldar-Saad01\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaldar-Saad01&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p>
-&#x20; \<a href="[https://github.com/Mahaldar-Saad01](https://github.com/Mahaldar-Saad01)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:onyx.saad\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/mahaldar-saad/](https://www.linkedin.com/in/mahaldar-saad/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+<p>
+&#x20; <a href="https://github.com/Mahaldar-Saad01">
+&#x20;   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+&#x20; </a>
+&#x20; <a href="mailto\:onyx.saad@gmail.com">
+&#x20;   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+&#x20; </a>
+&#x20; <a href="https://www.linkedin.com/in/mahaldar-saad/">
+&#x20;   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+&#x20; </a>
+</p>
 
 ---
 
