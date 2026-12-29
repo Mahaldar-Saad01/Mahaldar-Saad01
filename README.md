@@ -68,8 +68,8 @@ Computer Science undergraduate specializing in Artificial Intelligence. Interest
 &#x20; <a href="https://github.com/Mahaldar-Saad01">
 &#x20;   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 &#x20; </a>
-&#x20; <a href="mailto\:onyx.saad\@gmail.com">
-&#x20;   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+&#x20; <a href="mailto:onyx.saad@gmail.com">
+&#x20;  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 &#x20; </a>
 &#x20; <a href="https://www.linkedin.com/in/mahaldar-saad/">
 &#x20;   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -79,6 +79,5 @@ Computer Science undergraduate specializing in Artificial Intelligence. Interest
 ---
 
 <p align="center">
-&#x20; <i>Building intelligent solutions, one project at a time. 🚀</i>
+  <i>Building intelligent solutions, one project at a time. 🚀</i>
 </p>
-
