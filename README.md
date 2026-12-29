@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahaldar%20Mohammed%20Saad&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" alt="Mahaldar Mohammed Saad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=React+%2B+Django+developer;Building+LINGORA;Always+learning" alt="CS Undergrad, hello There" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Exploring+AI+%26+Machine+Learning;Building+Intelligent+Applications;Passionate+about+Backend+Development;Learning+Deep+Learning+%26+GenAI;Solving+Problems+with+Python+%26+DSA" alt="My interests" />
 
 </div>
 
